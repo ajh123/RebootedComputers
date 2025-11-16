@@ -21,3 +21,6 @@ stonecutter {
 }
 
 rootProject.name = "Rebooted Computers"
+
+include(":sedna")
+project(":sedna").projectDir = File("./libs/sedna")
