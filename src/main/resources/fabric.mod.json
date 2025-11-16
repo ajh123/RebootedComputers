@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "${id}",
+  "version": "${version}",
+  "name": "${name}",
+  "description": "This is an example description! Tell everyone what your mod is about!",
+  "authors": [
+    "ajh123"
+  ],
+  "contact": {
+    "homepage": "https://github.com/ajh123/RebootedComputers",
+    "sources": "https://github.com/ajh123/RebootedComputers"
+  },
+  "license": "CC0-1.0",
+  "icon": "assets/rebooted_computers/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "me.ajh123.rebooted_computers.RebootedComputers"
+    ]
+  },
+  "mixins": [
+    "rebooted_computers.mixins.json"
+  ],
+  "accessWidener": "rebooted_computers.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.17",
+    "minecraft": "${minecraft}"
+  }
+}
